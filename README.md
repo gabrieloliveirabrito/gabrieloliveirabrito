@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou o Gabriel Oliveira Brito!
+# 👋 Olá, eu sou o Gabriel Moraes Oliveira!
 
 🚀 **Desenvolvedor de Jogos & Web** | C# | Unity3D | ASP.NET | Blazor | NextJS
 
@@ -9,8 +9,6 @@
 💻 Programo desde os 7 anos de idade, iniciando com **PHP e Delphi**, e ao longo dos anos me especializei em **C#**, **Unity3D**, desenvolvimento web e **servidores de jogos**. Atualmente, sou **Desenvolvedor na 7TEEN Games**, onde dou manutenção em código legado de servidores e desenvolvo aplicações web modernas com **PHP/Laravel, NextJS e Blazor**.
 
 🛠️ Também possuo experiência com **infraestrutura e suporte técnico**, tendo atuado por 4 anos na **Câmara Municipal de Passos**, onde trabalhei com **servidores Windows/Linux, redes e manutenção de hardware/software**.
-
-🧠 **Neurodivergente (TEA)**, trago **foco extremo, pensamento lógico e atenção aos detalhes** para criar soluções eficientes e escaláveis. Sou apaixonado por tecnologia, sempre buscando novos desafios e aprimoramento contínuo!
 
 ---
 
